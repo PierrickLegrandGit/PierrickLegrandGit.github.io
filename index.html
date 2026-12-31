@@ -1,24 +1,32 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accueil — Pierrick Legrand</title><meta name="description" content="Pierrick Legrand — professeur des universités à Bordeaux INP, chercheur à l'IMS et au sein de l'équipe-projet ASTRAL d'Inria.">
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<header><div class="wrap nav">
+<a class="brand" href="index.html">PIERRICK <span>LEGRAND</span></a>
+<button class="menu" aria-label="Ouvrir le menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+<nav>
+<a href="index.html">Accueil</a><a href="research.html">Recherche</a><a href="teaching.html">Enseignement</a><a href="career.html">Parcours</a><a href="engagement.html">Engagement</a><a class="nav-cta" href="contact.html">Contact ↗</a>
+</nav></div></header>
 
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Mon site personnel</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            max-width: 900px;
-            margin: 60px auto;
-            padding: 20px;
-            line-height: 1.6;
-            color: #333;
-        }
-        h1 { color: #174a75; }
-    </style>
-</head>
-<body>
-    <h1>Bienvenue sur mon site !</h1>
-    <p>Ma première page hébergée sur GitHub Pages.</p>
-</body>
-</html>
+<section class="hero"><div class="wrap hero-inner">
+<div class="eyebrow">Professeur des universités · Bordeaux, France</div>
+<h1>Comprendre les signaux.<br><em>Faire évoluer</em> les idées.</h1>
+<p>Je développe des approches mathématiques et computationnelles à la rencontre du traitement du signal, de l'évolution artificielle et de leurs applications — du vivant aux technologies, de la cognition à la musique.</p>
+<div class="hero-actions"><a class="btn primary" href="research.html">Explorer mes recherches ↗</a><a class="btn" href="career.html">Mon parcours</a></div>
+<div class="hero-meta"><span>Bordeaux INP · ENSC</span><span>IMS · UMR CNRS 5218</span><span>Inria · ASTRAL</span></div>
+</div></section>
+<main><div class="wrap">
+<div class="section-head"><div><div class="kicker">À propos</div><h2>À l'interface des<br>mathématiques et du réel.</h2></div><p>Enseignant-chercheur, je m'intéresse autant aux fondements théoriques qu'à la mise en œuvre de méthodes capables de répondre à des problèmes concrets.</p></div>
+<div class="intro-grid"><div><p class="lead">Mon fil conducteur : concevoir des outils mathématiques et algorithmiques, les comprendre en profondeur, puis les confronter à des données et à des usages réels.</p><p class="muted">Mes travaux mobilisent notamment l'analyse fractale et la régularité des signaux, les algorithmes évolutionnaires, l'optimisation et l'apprentissage automatique.</p></div><div><div class="kicker">Affiliations</div><p><strong>Professeur des universités</strong><br>Bordeaux INP — École Nationale Supérieure de Cognitique (ENSC)</p><p><strong>Chercheur</strong><br>IMS, UMR CNRS 5218 · équipe CIH / groupe Cognitique</p><p><strong>Chercheur associé</strong><br>Équipe-projet ASTRAL, Inria Centre de l'Université de Bordeaux</p></div></div>
+<div class="rule"></div><div class="section-head"><div><div class="kicker">Explorer</div><h2>Trois dimensions, un même fil scientifique.</h2></div></div>
+<div class="cards">
+<a class="card" href="research.html"><span class="card-no">01 / RESEARCH</span><div><h3>Recherche</h3><p>Traitement du signal, analyse fractale, évolution artificielle, optimisation et applications.</p></div><span class="arrow">↗</span></a>
+<a class="card" href="teaching.html"><span class="card-no">02 / TEACHING</span><div><h3>Enseignement</h3><p>Mathématiques appliquées, informatique, sciences cognitives et intelligence artificielle.</p></div><span class="arrow">↗</span></a>
+<a class="card" href="engagement.html"><span class="card-no">03 / COMMUNITY</span><div><h3>Engagement</h3><p>Animation scientifique, édition, responsabilités collectives et innovation.</p></div><span class="arrow">↗</span></a>
+</div></div></main>
+<section class="band"><div class="wrap band-grid"><div><div class="kicker">En quelques mots</div><h2>De Nantes à Bordeaux, avec un détour par le Mexique.</h2><p class="muted">Un parcours construit autour des mathématiques appliquées, de la recherche interdisciplinaire et du plaisir de faire dialoguer théorie et expérimentation.</p><a class="textlink" href="career.html">Découvrir le parcours complet →</a></div><div><div class="kicker">À découvrir</div><h2>Une minute avec Inria</h2><p class="muted">Un portrait vidéo autour de mon parcours, de mon métier et de mes recherches.</p><a class="textlink" href="https://www.canal-u.tv/chaines/inria/une-minute-avec/une-minute-avec-pierrick-legrand" target="_blank" rel="noopener">Voir le portrait sur Canal-U ↗</a></div></div></section>
+
+<footer><div class="wrap foot"><div><strong>Pierrick Legrand</strong><br><small>MATHEMATICS · SIGNAL PROCESSING · ARTIFICIAL EVOLUTION</small></div><small>© <span id="year"></span> Pierrick Legrand · Bordeaux, France</small></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
