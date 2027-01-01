@@ -1,29 +1,62 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Enseignement — Pierrick Legrand</title><meta name="description" content="Pierrick Legrand — professeur des universités à Bordeaux INP, chercheur à l'IMS et au sein de l'équipe-projet ASTRAL d'Inria.">
+<html lang="fr" data-theme="marine"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enseignement — Pierrick Legrand</title><meta name="description" content="Pierrick Legrand — professeur des universités à Bordeaux INP (ENSC), chercheur à l'IMS et à l'équipe-projet ASTRAL du Centre Inria de l'université de Bordeaux, chargé de mission IA de Bordeaux INP.">
+<script>try{var t=localStorage.getItem('pl-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="stylesheet" href="assets/style.css"></head><body>
-<header><div class="wrap nav">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site"><div class="wrap nav">
 <a class="brand" href="index.html">PIERRICK <span>LEGRAND</span></a>
-<button class="menu" aria-label="Ouvrir le menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
-<nav>
-<a href="index.html">Accueil</a><a href="research.html">Recherche</a><a href="projects.html">Projets</a><a href="publications.html">Publications</a><a href="sound.html">Sound &amp; Technology</a><a href="teaching.html">Enseignement</a><a href="career.html">Parcours</a><a href="engagement.html">Engagement</a><a class="nav-cta" href="contact.html">Contact ↗</a>
-</nav></div></header>
-
+<nav class="main" aria-label="Navigation principale"><a href="research.html">Recherche</a><a href="projects.html">Projets</a><a href="software.html">Logiciels</a><a href="publications.html">Publications</a><a href="sound.html">Son &amp; Tech</a><a href="mission-ia.html" class="hl">Mission IA</a><a href="teaching.html" aria-current="page">Enseignement</a><a href="career.html">Parcours</a><a href="engagement.html">Engagement</a><a class="nav-cta" href="contact.html">Contact ↗</a></nav>
+<div class="tools"><button type="button" class="theme-btn" aria-haspopup="true" aria-expanded="false" title="Changer le style du site"><span class="dot"></span><span class="lbl">Style</span></button>
+<button type="button" class="menu" aria-label="Ouvrir le menu" aria-expanded="false">☰</button></div>
+<div class="theme-panel" role="dialog" aria-label="Choix du style"></div>
+</div></header>
+<div id="contenu"></div>
 <section class="page-hero"><div class="wrap"><div class="eyebrow">Teaching · Transmission</div><h1>Enseignement</h1><p>Transmettre des outils pour modéliser, raisonner et expérimenter — et donner aux étudiants les moyens de comprendre les technologies qu'ils utiliseront et construiront.</p></div></section>
-<main><div class="wrap content">
-<h2>Former à la pensée mathématique et computationnelle</h2>
+<main><section class="sec"><div class="wrap">
+<div class="block"><div class="block-label"><div class="kicker num"><b>01</b>Approche</div><h2>Former à la pensée mathématique et computationnelle</h2></div><div class="block-body">
 <p>Mes enseignements se situent à l'interface des mathématiques appliquées, de l'informatique et des sciences cognitives. J'accorde une place importante à l'articulation entre concepts, méthodes et mise en pratique : comprendre un modèle, l'implémenter, observer ses limites et interpréter ses résultats.</p>
-<h2>Mathématiques & informatique</h2>
-<ul><li><strong>Algèbre et espaces vectoriels</strong> — fondements mathématiques et raisonnement abstrait en licence MIASHS.</li><li><strong>Espaces euclidiens</strong> — géométrie, structure et applications en deuxième année de licence.</li><li><strong>Informatique pour les mathématiques</strong> — programmation, simulations de Monte-Carlo, fractales et évolution artificielle.</li></ul>
-<h2>Intelligence artificielle & sciences cognitives</h2>
-<p>À l'ENSC et dans les formations associées, mes interventions portent notamment sur l'intelligence artificielle, les algorithmes évolutionnaires, les réseaux de neurones et les usages des outils génératifs. L'enjeu est de développer une culture technique et critique : comprendre les mécanismes, identifier les limites, questionner les biais et évaluer les conséquences des systèmes d'IA.</p>
-<h2>Chaire IBM France — ENSC</h2>
-<p>Je suis titulaire de la chaire IBM France de l'ENSC. Cette chaire contribue à rapprocher formation d'ingénieur, technologies émergentes et pratiques professionnelles, à travers des modules spécialisés et des parcours de certification par badges.</p>
-<h2>Ressources pédagogiques</h2>
-<p>Les supports et activités de cours sont accessibles aux étudiants sur les plateformes pédagogiques dédiées :</p>
-<ul><li><a class="textlink" href="https://moodle-miashs.uf-mi.u-bordeaux.fr/" target="_blank" rel="noopener">Moodle — Licence MIASHS ↗</a></li><li><a class="textlink" href="https://ensc.bordeaux-inp.fr/" target="_blank" rel="noopener">École Nationale Supérieure de Cognitique ↗</a></li></ul>
-</div></main>
-
-<footer><div class="wrap foot"><div><strong>Pierrick Legrand</strong><br><small>MATHEMATICS · SIGNAL PROCESSING · ARTIFICIAL EVOLUTION</small></div><small>© <span id="year"></span> Pierrick Legrand · Bordeaux, France</small></div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<p>Pour chaque cours, je rédige un polycopié « à trous » : théorèmes et définitions sont fournis, démonstrations et exemples sont complétés en séance. Les étudiants construisent ainsi leurs notes sur une base solide.</p>
+<div class="callout"><h3>Prix du meilleur enseignant</h3><p style="margin:0">Décerné à dix reprises par les étudiants de la licence MIASHS.</p></div>
+</div></div>
+<div class="block"><div class="block-label"><div class="kicker num"><b>02</b>ENSC · Bordeaux INP</div><h2>Matlab, traitement du signal, évolution artificielle</h2></div><div class="block-body">
+<ul>
+<li><strong>Traitement du signal</strong> (1<sup>re</sup> et 2<sup>e</sup> années) — transformée de Fourier, échantillonnage ; j'en coordonne les enseignements.</li>
+<li><strong>Initiation à Matlab</strong> (2<sup>e</sup> année).</li>
+<li><strong>Évolution artificielle</strong> (3<sup>e</sup> année, parcours IA).</li>
+</ul>
+<p>En TP, j'aime construire des applications ludiques : un signal audio présenté comme un escape game, où il faut reconnaître par analyse spectrale les touches d'un clavier téléphonique pour retrouver le numéro à appeler ; ou des signaux collectés par les étudiants eux-mêmes.</p>
+</div></div>
+<div class="block"><div class="block-label"><div class="kicker num"><b>03</b>Université de Bordeaux</div><h2>Licence MIASHS &amp; master</h2></div><div class="block-body">
+<ul>
+<li><strong>Algèbre</strong> (L1) — avec des tests Moodle/Stack à énoncés aléatoires et correction formelle.</li>
+<li><strong>Espaces euclidiens</strong> (L2).</li>
+<li><strong>Informatique pour les mathématiques</strong> (L2) — entièrement construite : Monte-Carlo, ensembles de Mandelbrot et de Julia, algorithmes génétiques… une initiation à la recherche.</li>
+<li><strong>Traitement du signal</strong> (L3 et master Sciences cognitives, parcours TECH).</li>
+<li><strong>Acquisition et traitement de signaux EEG</strong> (master) — acquisition sur des étudiants volontaires, puis détection yeux ouverts / yeux fermés.</li>
+</ul>
+</div></div>
+<div class="block"><div class="block-label"><div class="kicker num"><b>04</b>Formation continue</div><h2>DU, graduate program &amp; international</h2></div><div class="block-body">
+<ul>
+<li><strong>DU Big Data et Statistique pour l'Ingénieur</strong> — évolution artificielle et détection de données aberrantes.</li>
+<li><strong>Graduate Program Numerics</strong> — détection d'outliers, semaine thématique IoT (en anglais).</li>
+<li><strong>Mexique</strong> — cours à l'Institut technologique de Tijuana et au CITEDI, encore en septembre 2025.</li>
+</ul>
+</div></div>
+<div class="block"><div class="block-label"><div class="kicker num"><b>05</b>Responsabilités</div><h2>Piloter &amp; outiller les formations</h2></div><div class="block-body">
+<div class="item"><strong>Direction de la chaire IBM France — ENSC (depuis 2024)</strong><small>Coordination des interventions de professionnels d'IBM, badges d'excellence, collaborations pédagogiques et de recherche.</small></div>
+<div class="item"><strong>Responsable de la mention de licence MIASHS (2023–2024)</strong><small>Environ 300 étudiants ; Parcoursup, blocs de compétences, nouvelles maquettes de L2 et L3. Auparavant responsable de la 2<sup>e</sup> année.</small></div>
+<div class="item"><strong>Plateforme Moodle MIASHS (2006–2025)</strong><small>Mise en place de la première plateforme Moodle de l'université de Bordeaux, puis administration pendant 19 ans : 130 unités d'enseignement, plus de 4 000 utilisateurs, parcours de remédiation pour les futurs entrants.</small></div>
+<div class="item"><strong>Projet national HILISIT (2021–2022)</strong><small>Construction du module hybride Probabilités et Statistiques.</small></div>
+<div class="item"><strong>Cellule d'aide du collège Sciences et Technologies (2020)</strong><small>Continuité pédagogique pendant le confinement.</small></div>
+</div></div>
+<div class="block"><div class="block-label"><div class="kicker num"><b>06</b>IA &amp; pédagogie</div><h2>Comprendre les outils génératifs</h2></div><div class="block-body">
+<p>L'enjeu est de développer une culture technique et critique : comprendre les mécanismes, identifier les limites, questionner les biais. Comme <a href="mission-ia.html">chargé de mission IA de Bordeaux INP</a>, j'accompagne aussi les équipes pédagogiques : ateliers, café pédagogique, module IA générative à l'ENSMAC.</p>
+</div></div>
+<div class="block"><div class="block-label"><div class="kicker num"><b>07</b>Ressources</div><h2>Ressources pédagogiques</h2></div><div class="block-body">
+<ul><li><a href="https://moodle-miashs.uf-mi.u-bordeaux.fr/" target="_blank" rel="noopener">Moodle — Licence MIASHS ↗</a></li><li><a href="https://ensc.bordeaux-inp.fr/" target="_blank" rel="noopener">École Nationale Supérieure de Cognitique ↗</a></li></ul>
+</div></div>
+</div></section></main>
+<footer class="site"><div class="wrap foot"><div><strong>Pierrick Legrand</strong><br><small>MATHEMATICS · SIGNAL PROCESSING · ARTIFICIAL EVOLUTION · AI</small></div><small>© <span class="js-year"></span> Pierrick Legrand · Bordeaux, France</small></div></footer>
+<script src="assets/site.js"></script>
 </body></html>

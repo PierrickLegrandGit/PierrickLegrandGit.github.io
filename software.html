@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr" data-theme="marine"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logiciels &amp; Matlab — Pierrick Legrand</title><meta name="description" content="FracLab 3.0, toolbox Matlab d'analyse fractale et multifractale : téléchargement pour macOS et installation.">
+<script>try{var t=localStorage.getItem('pl-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site"><div class="wrap nav">
+<a class="brand" href="index.html">PIERRICK <span>LEGRAND</span></a>
+<nav class="main" aria-label="Navigation principale"><a href="research.html">Recherche</a><a href="projects.html">Projets</a><a href="software.html" aria-current="page">Logiciels</a><a href="publications.html">Publications</a><a href="sound.html">Son &amp; Tech</a><a href="mission-ia.html" class="hl">Mission IA</a><a href="teaching.html">Enseignement</a><a href="career.html">Parcours</a><a href="engagement.html">Engagement</a><a class="nav-cta" href="contact.html">Contact ↗</a></nav>
+<div class="tools"><button type="button" class="theme-btn" aria-haspopup="true" aria-expanded="false" title="Changer le style du site"><span class="dot"></span><span class="lbl">Style</span></button>
+<button type="button" class="menu" aria-label="Ouvrir le menu" aria-expanded="false">☰</button></div>
+<div class="theme-panel" role="dialog" aria-label="Choix du style"></div>
+</div></header>
+<div id="contenu"></div>
+<section class="page-hero"><div class="wrap"><div class="eyebrow">Logiciels · Matlab · Science ouverte</div><h1>Logiciels &amp; <em>Matlab</em></h1><p>Des outils libres pour prolonger les travaux de recherche : analyse fractale, régularité höldérienne, multifractalité — directement dans Matlab.</p><div class="crumbs"><a href="#fraclab">FracLab 3.0</a><a href="#installation">Installation</a><a href="#ressources">Ressources</a></div></div></section>
+<main>
+<section class="sec" id="fraclab"><div class="wrap">
+<div class="block"><div class="block-label"><div class="kicker num"><b>01</b>Matlab</div><h2>FracLab 3.0</h2></div><div class="block-body">
+<p class="lead">FracLab est une toolbox Matlab libre pour l'analyse fractale et multifractale des signaux et des images.</p>
+<p>Elle rassemble des méthodes d'estimation de la régularité (exposants de Hölder ponctuels et locaux), d'analyse multifractale, de synthèse de processus (mouvement brownien fractionnaire, multifractionnaire, mesures multinomiales…), de débruitage et d'interpolation, accessibles en ligne de commande ou via une interface graphique. Elle est développée à Inria (© INRIA 1998–2026).</p>
+<p>J'en ai été responsable du développement dès 2000, comme ingénieur de recherche à l'IRCCyN (Nantes), puis pendant ma thèse avec Jacques Lévy Véhel ; mes méthodes de débruitage et d'interpolation y sont intégrées.</p>
+<div class="download">
+<div><span class="badge">Version 3.0 · macOS</span><h3>FracLab 3.0 pour macOS</h3><p class="muted" style="margin:0">Apple Silicon (M1–M4) · MATLAB récent (testé sous R2025b) · MEX précompilés inclus · archive ZIP, 9,4 Mo</p></div>
+<a class="btn" href="downloads/FracLab_3.0_macOS.zip" download>Télécharger ↓</a>
+</div>
+<p class="muted">Les Mac Intel ne sont pas pris en charge par ce paquet. Pour les autres plateformes, voir le <a href="https://project.inria.fr/fraclab/" target="_blank" rel="noopener">site du projet FracLab ↗</a>.</p>
+</div></div>
+</div></section>
+
+<section class="sec alt" id="installation"><div class="wrap">
+<div class="block"><div class="block-label"><div class="kicker num"><b>02</b>Mode d'emploi</div><h2>Installation</h2></div><div class="block-body">
+<ol class="steps">
+<li><strong>Décompresser l'archive</strong> et placer le dossier <code>FracLab_3.0</code> à son emplacement définitif, par exemple <code>~/Documents/MATLAB/FracLab_3.0</code>.</li>
+<li><strong>Autoriser l'exécution des fichiers MEX.</strong> macOS bloque les exécutables téléchargés ; sans cette étape, MATLAB indique que les MEX « ne peuvent pas être ouverts ». Dans le Terminal :
+<pre>xattr -dr com.apple.quarantine ~/Documents/MATLAB/FracLab_3.0</pre></li>
+<li><strong>Ajouter FracLab au chemin MATLAB</strong> :
+<pre>cd ~/Documents/MATLAB/FracLab_3.0/Gui
+flpath</pre></li>
+<li><strong>Lancer FracLab</strong> :
+<pre>fraclab</pre></li>
+</ol>
+<div class="callout"><h3>Test rapide</h3><pre style="margin:0">mu_n = binom(.2, 'meas', 10);  plot(mu_n)</pre></div>
+</div></div>
+</div></section>
+
+<section class="sec" id="ressources"><div class="wrap">
+<div class="block"><div class="block-label"><div class="kicker num"><b>03</b>Ressources</div><h2>Documentation</h2></div><div class="block-body">
+<ul>
+<li>Site officiel : <a href="https://project.inria.fr/fraclab/" target="_blank" rel="noopener">project.inria.fr/fraclab ↗</a></li>
+<li>L'archive contient l'aide HTML complète (dossier <code>Help</code>), des démonstrations (<code>Demos</code>), des données d'exemple (<code>Data</code>), l'historique des versions (<code>changelog.txt</code>) et la licence (<code>license.txt</code>).</li>
+<li>Fondements scientifiques : voir l'axe <a href="research.html#fractal">Régularité höldérienne</a>.</li>
+<li>J'enseigne aussi Matlab et le traitement du signal à l'ENSC : voir <a href="teaching.html">Enseignement</a>.</li>
+</ul>
+</div></div>
+</div></section>
+</main>
+<footer class="site"><div class="wrap foot"><div><strong>Pierrick Legrand</strong><br><small>MATHEMATICS · SIGNAL PROCESSING · ARTIFICIAL EVOLUTION · AI</small></div><small>© <span class="js-year"></span> Pierrick Legrand · Bordeaux, France</small></div></footer>
+<script src="assets/site.js"></script>
+</body></html>

@@ -1,34 +1,73 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Recherche — Pierrick Legrand</title><meta name="description" content="Pierrick Legrand — professeur des universités à Bordeaux INP, chercheur à l'IMS et au sein de l'équipe-projet ASTRAL d'Inria.">
+<html lang="fr" data-theme="marine"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recherche — Pierrick Legrand</title><meta name="description" content="Pierrick Legrand — professeur des universités à Bordeaux INP (ENSC), chercheur à l'IMS et à l'équipe-projet ASTRAL du Centre Inria de l'université de Bordeaux, chargé de mission IA de Bordeaux INP.">
+<script>try{var t=localStorage.getItem('pl-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="stylesheet" href="assets/style.css"></head><body>
-<header><div class="wrap nav">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site"><div class="wrap nav">
 <a class="brand" href="index.html">PIERRICK <span>LEGRAND</span></a>
-<button class="menu" aria-label="Ouvrir le menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
-<nav>
-<a href="index.html">Accueil</a><a href="research.html">Recherche</a><a href="projects.html">Projets</a><a href="publications.html">Publications</a><a href="sound.html">Sound &amp; Technology</a><a href="teaching.html">Enseignement</a><a href="career.html">Parcours</a><a href="engagement.html">Engagement</a><a class="nav-cta" href="contact.html">Contact ↗</a>
-</nav></div></header>
-
-<section class="page-hero"><div class="wrap"><div class="eyebrow">Research · Applied mathematics</div><h1>Recherche</h1><p>Développer des méthodes, comprendre leurs propriétés et les mettre à l'épreuve de problèmes concrets : telle est la logique qui relie mes travaux.</p></div></section>
-<main><div class="wrap content">
-<div class="kicker">Axes scientifiques</div><h2>Régularité des signaux & analyse fractale</h2>
-<p>Une partie de mes recherches porte sur la caractérisation de la régularité locale des signaux, notamment à travers l'exposant de Hölder, les ondelettes et les outils d'analyse fractale. Ces approches permettent de décrire des structures multi-échelles et d'élaborer des méthodes de débruitage, d'interpolation et d'estimation.</p>
-<p>Ces travaux s'inscrivent dans une continuité allant des contributions théoriques sur les propriétés et les performances des estimateurs à leur intégration dans des outils logiciels, notamment la toolbox libre <a class="textlink" href="https://project.inria.fr/fraclab/" target="_blank" rel="noopener">FracLab</a>.</p>
-<div class="taglist"><span class="tag">Hölder regularity</span><span class="tag">Wavelets</span><span class="tag">Fractal analysis</span><span class="tag">Denoising</span><span class="tag">Interpolation</span></div>
-<h2>Algorithmes évolutionnaires & optimisation</h2>
-<p>Je m'intéresse aux algorithmes génétiques, aux stratégies d'évolution et à la programmation génétique, aussi bien du point de vue de leurs mécanismes que de leurs applications. L'évolution artificielle offre un cadre puissant pour explorer des espaces de solutions complexes, notamment lorsque les critères d'évaluation sont difficiles à formaliser ou impliquent une interaction humaine.</p>
-<p>Un intérêt particulier est porté aux approches interactives, à l'optimisation stochastique et aux méthodes hybrides combinant plusieurs familles d'algorithmes.</p>
-<div class="taglist"><span class="tag">Evolutionary computation</span><span class="tag">Genetic programming</span><span class="tag">Stochastic optimisation</span><span class="tag">Interactive evolution</span></div>
-<h2>Des applications interdisciplinaires</h2>
-<p>Ces outils trouvent des prolongements dans plusieurs domaines : analyse de signaux physiologiques (EEG, ECG, oculométrie), interfaces et dispositifs d'assistance, adaptation de paramètres d'implants cochléaires, analyse de signaux audio et modélisation d'effets pour instruments de musique.</p>
-<p>Mes recherches actuelles s'inscrivent également dans des collaborations autour de l'apprentissage automatique, des réseaux de neurones et de l'émulation de traitements audio.</p>
-<h2>Publications & productions scientifiques</h2>
-<p>Pour consulter la liste bibliographique détaillée et les références actualisées, rendez-vous sur ma page institutionnelle :</p>
-<p><a class="textlink" href="https://www.math.u-bordeaux.fr/~plegra100p/Publications.php" target="_blank" rel="noopener">Publications scientifiques — liste complète ↗</a></p>
-<p><a class="textlink" href="https://hal.science/search/index/?q=Pierrick%20Legrand" target="_blank" rel="noopener">Rechercher mes publications dans HAL ↗</a></p>
-<h2>Équipes & laboratoires</h2><ul><li><a class="textlink" href="https://www.ims-bordeaux.fr/" target="_blank" rel="noopener">IMS — UMR CNRS 5218</a>, Bordeaux INP / Université de Bordeaux.</li><li><a class="textlink" href="https://www.inria.fr/fr/astral" target="_blank" rel="noopener">Équipe-projet ASTRAL</a>, Inria Centre de l'Université de Bordeaux.</li></ul>
-</div></main>
-
-<footer><div class="wrap foot"><div><strong>Pierrick Legrand</strong><br><small>MATHEMATICS · SIGNAL PROCESSING · ARTIFICIAL EVOLUTION</small></div><small>© <span id="year"></span> Pierrick Legrand · Bordeaux, France</small></div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<nav class="main" aria-label="Navigation principale"><a href="research.html" aria-current="page">Recherche</a><a href="projects.html">Projets</a><a href="software.html">Logiciels</a><a href="publications.html">Publications</a><a href="sound.html">Son &amp; Tech</a><a href="mission-ia.html" class="hl">Mission IA</a><a href="teaching.html">Enseignement</a><a href="career.html">Parcours</a><a href="engagement.html">Engagement</a><a class="nav-cta" href="contact.html">Contact ↗</a></nav>
+<div class="tools"><button type="button" class="theme-btn" aria-haspopup="true" aria-expanded="false" title="Changer le style du site"><span class="dot"></span><span class="lbl">Style</span></button>
+<button type="button" class="menu" aria-label="Ouvrir le menu" aria-expanded="false">☰</button></div>
+<div class="theme-panel" role="dialog" aria-label="Choix du style"></div>
+</div></header>
+<div id="contenu"></div>
+<section class="page-hero"><div class="wrap"><div class="eyebrow">Recherche · Mathématiques appliquées</div><h1>Recherche</h1><p>Développer des méthodes, comprendre leurs propriétés et les mettre à l'épreuve de problèmes concrets : telle est la logique qui relie mes travaux.</p><div class="crumbs"><a href="#fractal">Régularité</a><a href="#entropie">Entropies</a><a href="#evol">Évolution artificielle</a><a href="#audio">Audio</a><a href="#appli">Applications</a><a href="#brevets">Brevets</a><a href="#theses">Thèses</a></div></div></section>
+<main><section class="sec"><div class="wrap">
+<div class="block" id="fractal"><div class="block-label"><div class="kicker num"><b>01</b>Axe 1</div><h2>Régularité höldérienne &amp; coefficient de Hurst</h2></div><div class="block-body">
+<p>Une partie de mes recherches porte sur la caractérisation de la régularité locale des signaux, à travers l'exposant de Hölder, les ondelettes et les outils d'analyse fractale. À partir de ces estimateurs, j'ai construit des méthodes de <strong>débruitage</strong> aux taux de convergence comparables aux meilleures méthodes de la littérature, et une méthode d'<strong>interpolation</strong> qui conserve la régularité höldérienne.</p>
+<p>Ces contributions sont intégrées à la toolbox Matlab <a href="software.html">FracLab</a>, dont j'ai été responsable du développement.</p>
+<p>Avec Eric Grivel (IMS), je travaille aussi sur l'estimation du <strong>coefficient de Hurst</strong> par Detrended Fluctuation Analysis (DFA) et ses variantes : DFA continue (CDFA) et régularisée, variantes fondées sur LOESS et LOWESS reliant DFA et DMA, et un formalisme matriciel commun qui permet d'interpréter toutes ces méthodes en termes de filtrage. Ces travaux ont donné lieu à plusieurs brevets avec Thales.</p>
+<div class="taglist"><span class="tag">Hölder regularity</span><span class="tag">Wavelets</span><span class="tag">Hurst / DFA</span><span class="tag">Denoising</span><span class="tag">Interpolation</span></div>
+</div></div>
+<div class="block" id="entropie"><div class="block-label"><div class="kicker num"><b>02</b>Axe 1 bis</div><h2>Entropies multi-échelles</h2></div><div class="block-body">
+<p>Pour mieux caractériser la complexité des signaux à différentes échelles, nous avons revisité l'<strong>entropie multi-échelle</strong> (MSE) en remplaçant le filtrage moyenneur classique par des filtres passe-bas adaptés à l'échelle, puis introduit le <strong>taux d'entropie multi-échelle</strong> (MSER), dont nous avons établi des expressions analytiques pour les processus AR, MA et ARMA, et enfin le <strong>taux de cross-entropie multi-échelle</strong> (MCER) pour mesurer la dépendance entre deux signaux.</p>
+<p>Application : la détection du « tunneling attentionnel », avec une nette amélioration de la discrimination entre états cognitifs.</p>
+</div></div>
+<div class="block" id="evol"><div class="block-label"><div class="kicker num"><b>03</b>Axe 2</div><h2>Algorithmes évolutionnaires &amp; programmation génétique</h2></div><div class="block-body">
+<p>Je m'intéresse aux algorithmes génétiques, aux stratégies d'évolution et à la programmation génétique (GP), de leurs mécanismes à leurs applications — notamment lorsque les critères d'évaluation sont difficiles à formaliser ou impliquent une interaction humaine.</p>
+<p>Avec l'Institut technologique de Tijuana, nous avons étudié l'influence du calcul de la fitness sur le <em>bloat</em>, la prédiction de la difficulté d'un problème pour un classifieur GP, l'optimisation locale des arbres et la <strong>novelty search</strong> appliquée à la classification, au clustering et à la régression symbolique.</p>
+<div class="callout"><h3>Distinctions</h3><p style="margin:0">Deux <strong>Best Paper Awards</strong> à GECCO 2010 (sections Genetic Programming et Real-World Applications) pour l'estimation de la régularité höldérienne par évolution artificielle, et trois fois <strong>finaliste des « Humies Awards »</strong> (2007, 2013, 2020), qui récompensent des résultats compétitifs avec l'humain produits par calcul évolutionnaire.</p></div>
+<div class="taglist"><span class="tag">Genetic programming</span><span class="tag">Novelty search</span><span class="tag">Interactive evolution</span><span class="tag">Reservoir computing</span></div>
+</div></div>
+<div class="block" id="audio"><div class="block-label"><div class="kicker num"><b>04</b>Axe 3</div><h2>Apprentissage profond &amp; audio</h2></div><div class="block-body">
+<p>La modélisation « analogique virtuelle » cherche à reproduire numériquement des circuits audio, comme les amplificateurs à lampes. Les réseaux de neurones sont une alternative efficace aux méthodes classiques, sous deux contraintes fortes : le temps réel (latence inférieure à 10 ms) et l'aliasing créé par les non-linéarités.</p>
+<p>Dans le cadre des thèses CIFRE de Tara Vanhatalo (avec Two Notes) et de Yann Bourdin (avec Arturia), des modèles performants d'amplificateurs, de compresseurs et d'effets variant dans le temps ont été développés et intégrés à des prototypes temps réel. Voir <a href="sound.html">Sound &amp; Technology</a>.</p>
+</div></div>
+<div class="block" id="appli"><div class="block-label"><div class="kicker num"><b>05</b>Applications</div><h2>Des applications interdisciplinaires</h2></div><div class="block-body">
+<ul>
+<li><strong>Santé</strong> — réglage automatique d'implants cochléaires par algorithme évolutionnaire : chez 27 patients en audition bimodale, la reconnaissance de la parole dans le bruit passe de 42 % à 65 %.</li>
+<li><strong>Aéronautique &amp; crew monitoring</strong> — signatures extraites de biosignaux, détection de perte de connaissance en vol, désignation d'objets par eye-tracking en cockpit (avec Thales).</li>
+<li><strong>Surveillance maritime</strong> — détection d'anomalies sur des données AIS et radar en Méditerranée (GeoTrackNet), démonstrateur livré à Thales.</li>
+<li><strong>Droit</strong> — juges virtuels par IA pour quantifier le risque juridique, conçus avec Jacques Lévy Véhel pour Case Law Analytics, puis un outil combinant LLM et modèles pour les avocats.</li>
+<li><strong>Prévision</strong> — reservoir computing et prédiction de séries temporelles complexes (hospitalisations COVID, par exemple).</li>
+<li><strong>Pédagogie</strong> — outils pour l'enseignement des mathématiques avec Pyxiscience.</li>
+</ul>
+<p>Voir <a href="projects.html#industrie">les collaborations industrielles</a>.</p>
+</div></div>
+<div class="block" id="brevets"><div class="block-label"><div class="kicker num"><b>06</b>Valorisation</div><h2>Brevets</h2></div><div class="block-body">
+<div class="item"><strong>Procédé de détection d'anomalie de pistes et dispositif associé</strong><small>Brevet européen délivré (EP 4579524), titulaire Thales — avec E. Grivel, L. Stefanutto, V. Ibanez.</small></div>
+<div class="item"><strong>Dispositif et procédé d'analyse de l'état d'un système en contexte bruité</strong><small>Extensions États-Unis, Europe et Chine — Thales / Université de Bordeaux, avec E. Grivel, B. Berthelot, J.-M. André.</small></div>
+<div class="item"><strong>Contrôle de la variance pour l'estimation du coefficient de Hurst (DFA / DMA) · Estimation du coefficient de Hurst en contexte bruité</strong><small>Issus de la thèse CIFRE Thales de Bastien Berthelot, GIS ALBATROS.</small></div>
+<div class="item"><strong>Détection de perte de connaissance en conditions opérationnelles de vol</strong><small>Déposant Thales.</small></div>
+</div></div>
+<div class="block" id="theses"><div class="block-label"><div class="kicker num"><b>07</b>Encadrement</div><h2>Thèses dirigées</h2></div><div class="block-body">
+<h3 style="margin-top:0">En cours</h3>
+<div class="item"><strong>Alexandre Leys — CIFRE Thales (2025–2028)</strong><small>Optimisation de la planification collaborative des opérations aériennes tenant compte des préférences des utilisateurs. Co-direction avec Eric Grivel.</small></div>
+<div class="item"><strong>Julien Testu — contrat doctoral (EDMI)</strong><small>Exploration des architectures de réservoir par méthodes évolutionnaires.</small></div>
+<h3>Soutenues</h3>
+<div class="item"><strong>Yann Bourdin — CIFRE Arturia (2023–2026)</strong><small>Apprentissage profond pour la modélisation de systèmes paramétrables hautement non linéaires et variant dans le temps ; application aux effets audio. Soutenance le 8 juin 2026. <a href="https://ybourdin.github.io/sptvmod/" target="_blank" rel="noopener">Site compagnon ↗</a></small></div>
+<div class="item"><strong>Tara Vanhatalo — CIFRE Two Notes (2021–2024)</strong><small>Simulation en temps réel d'effets audio non linéaires par intelligence artificielle. Co-direction avec Myriam Desainte-Catherine.</small></div>
+<div class="item"><strong>Bastien Berthelot — CIFRE Thales (2018–2021)</strong><small>Algorithmes de traitement du signal pour l'extraction de signatures robustes sur des biosignaux. Aujourd'hui chercheur chez Thales.</small></div>
+<div class="item"><strong>Emigdio Z. Flores (2017), Yuliana Martinez (2016), Enrique Naredo (2016)</strong><small>Programmation génétique — co-directions avec Leonardo Trujillo, Institut technologique de Tijuana (Mexique).</small></div>
+<div class="item"><strong>Laurent Vézard (2013)</strong><small>Réduction de dimension en apprentissage supervisé ; prédiction de l'état de vigilance à partir d'EEG.</small></div>
+<p class="muted" style="margin-top:18px">Également : encadrement d'ingénieurs de recherche avec Thales (surveillance maritime, eye-tracking en cockpit) et de nombreux stages et projets de fin d'études.</p>
+</div></div>
+<div class="block"><div class="block-label"><div class="kicker num"><b>08</b>Équipes</div><h2>Équipes &amp; laboratoires</h2></div><div class="block-body">
+<ul><li><a href="https://www.ims-bordeaux.fr/" target="_blank" rel="noopener">IMS — UMR CNRS 5218</a>, Bordeaux INP / Université de Bordeaux — équipe CIH, groupe Cognitique.</li><li><a href="https://www.inria.fr/fr/astral" target="_blank" rel="noopener">Équipe-projet ASTRAL</a>, Centre Inria de l'université de Bordeaux.</li><li>GIS ALBATROS (Thales, Bordeaux INP, Université de Bordeaux, Inria, CNRS) — animateur du thème Signal-Image de 2020 à 2022.</li></ul>
+<p>Liste complète des publications : page <a href="publications.html">Publications</a> (HAL).</p>
+</div></div>
+</div></section></main>
+<footer class="site"><div class="wrap foot"><div><strong>Pierrick Legrand</strong><br><small>MATHEMATICS · SIGNAL PROCESSING · ARTIFICIAL EVOLUTION · AI</small></div><small>© <span class="js-year"></span> Pierrick Legrand · Bordeaux, France</small></div></footer>
+<script src="assets/site.js"></script>
 </body></html>

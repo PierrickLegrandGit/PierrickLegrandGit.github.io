@@ -1,19 +1,51 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sound &amp; Technology — Pierrick Legrand</title><meta name="description" content="Recherche et création à l'interface du son, de l'intelligence artificielle et des technologies musicales."><link rel="stylesheet" href="assets/style.css"></head><body>
-<header><div class="wrap nav"><a class="brand" href="index.html">PIERRICK <span>LEGRAND</span></a><button class="menu" aria-label="Ouvrir le menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
-<nav><a href="index.html">Accueil</a><a href="research.html">Recherche</a><a href="projects.html">Projets</a><a href="publications.html">Publications</a><a href="sound.html">Sound &amp; Technology</a><a href="teaching.html">Enseignement</a><a href="career.html">Parcours</a><a href="engagement.html">Engagement</a><a class="nav-cta" href="contact.html">Contact ↗</a></nav></div></header>
-<section class="sound-hero"><div class="wrap sound-hero-inner"><div class="eyebrow">Sound · Research · Creation</div><h1>Sound is a field<br>of <em>experimentation.</em></h1>
+<html lang="fr" data-theme="marine"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sound &amp; Technology — Pierrick Legrand</title><meta name="description" content="Recherche et création à l'interface du son, de l'intelligence artificielle et des technologies musicales.">
+<script>try{var t=localStorage.getItem('pl-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site"><div class="wrap nav">
+<a class="brand" href="index.html">PIERRICK <span>LEGRAND</span></a>
+<nav class="main" aria-label="Navigation principale"><a href="research.html">Recherche</a><a href="projects.html">Projets</a><a href="software.html">Logiciels</a><a href="publications.html">Publications</a><a href="sound.html" aria-current="page">Son &amp; Tech</a><a href="mission-ia.html" class="hl">Mission IA</a><a href="teaching.html">Enseignement</a><a href="career.html">Parcours</a><a href="engagement.html">Engagement</a><a class="nav-cta" href="contact.html">Contact ↗</a></nav>
+<div class="tools"><button type="button" class="theme-btn" aria-haspopup="true" aria-expanded="false" title="Changer le style du site"><span class="dot"></span><span class="lbl">Style</span></button>
+<button type="button" class="menu" aria-label="Ouvrir le menu" aria-expanded="false">☰</button></div>
+<div class="theme-panel" role="dialog" aria-label="Choix du style"></div>
+</div></header>
+<div id="contenu"></div>
+<section class="sound-hero"><div class="wrap hero-inner"><div class="eyebrow">Sound · Research · Creation</div><h1>Sound is a field<br>of <em>experimentation.</em></h1>
 <p>À la croisée de la recherche scientifique, de l'informatique musicale et de la création sonore, j'explore les liens entre modèles, perception et technologies du son.</p>
-<div class="hero-actions"><a class="btn primary" href="#projects">Explorer les projets ↘</a><a class="btn" href="projects.html">Tous les projets</a></div><div class="hero-meta"><span>Digital audio</span><span>Machine learning</span><span>Music technology</span><span>Spatialisation</span></div></div></section>
-<main><div class="wrap"><div class="section-head"><div><div class="kicker">Un terrain de recherche singulier</div><h2>Quand la recherche<br>rencontre le son.</h2></div><p>Le son est à la fois un objet physique, un signal à analyser, une expérience perceptive et un matériau de création. Cette pluralité en fait un terrain privilégié pour les approches interdisciplinaires.</p></div>
-<p class="sound-statement">Modéliser un amplificateur, apprendre le comportement d'un effet audio, spatialiser une source ou concevoir une interaction musicale : autant de façons de faire dialoguer mathématiques, informatique et expérience sensible.</p><div class="rule"></div>
-<div id="projects" class="section-head"><div><div class="kicker">Selected work</div><h2>Projets &amp; collaborations</h2></div><p>Quelques initiatives à l'interface de l'audio numérique, de l'intelligence artificielle et de la recherche-création.</p></div>
-<div class="cards">
-<article class="sound-card"><span class="card-no">01 / M.E.T.A.L.S.</span><div><h3>Modeling Enhanced Techniques for Amplification, Localization, and Spatialisation</h3><p>Modélisation d'amplificateurs et de traitements pour guitare et basse, analyse perceptive et spatialisation sonore.</p></div><span class="arrow">↗</span></article>
-<article class="sound-card"><span class="card-no">02 / PRAETORIAN</span><div><h3>Modélisation &amp; interaction audio</h3><p>Recherche autour de la modélisation d'effets audio, des interfaces et de l'évaluation perceptive, en lien avec les environnements de création musicale.</p></div><span class="arrow">↗</span></article>
-<article class="sound-card"><span class="card-no">03 / DEEP LEARNING</span><div><h3>Émulation d'effets audio</h3><p>Apprentissage profond pour l'émulation de traitements audio contrôlables et l'étude de modèles capables de reproduire des comportements sonores complexes.</p></div><span class="arrow">↗</span></article>
-<article class="sound-card"><span class="card-no">04 / SCRIME</span><div><h3>Recherche-création</h3><p>Rencontres entre scientifiques, artistes et musiciens autour de l'informatique musicale, de l'expérimentation et des nouvelles formes d'interaction.</p></div><span class="arrow">↗</span></article>
-</div></div></main>
-<section class="sound-band"><div class="wrap band-grid"><div><div class="kicker">From signal to sensation</div><h2 style="font:700 34px Manrope;letter-spacing:-.05em">Écouter, mesurer, modéliser.</h2><p>Les outils de traitement du signal et d'apprentissage automatique ouvrent de nouvelles possibilités pour comprendre et transformer le son. Mais l'évaluation reste profondément liée à l'écoute, à la perception et aux usages.</p></div><div><div class="kicker">Écosystème</div><h2 style="font:700 34px Manrope;letter-spacing:-.05em">Des collaborations plurielles.</h2><p>Ces activités s'inscrivent dans un environnement associant recherche académique, informatique musicale, création et innovation, notamment autour du SCRIME, de PRAETORIAN et des projets de recherche sur les technologies audio.</p><p><a href="projects.html">Retrouver les projets scientifiques ↗</a></p></div></div></section>
-<footer><div class="wrap foot"><div><strong>Pierrick Legrand</strong><br><small>MATHEMATICS · SIGNAL PROCESSING · ARTIFICIAL EVOLUTION</small></div><small>© <span id="year"></span> Pierrick Legrand · Bordeaux, France</small></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script></body></html>
+<div class="hero-actions"><a class="btn primary" href="#projects">Explorer les projets ↘</a><a class="btn" href="#scenes">Concerts &amp; événements</a></div><div class="hero-meta"><span>Digital audio</span><span>Deep learning</span><span>Amp modelling</span><span>Spatialisation</span></div></div></section>
+
+<section class="sec"><div class="wrap">
+<div class="sec-head"><div><div class="kicker num"><b>01</b>Un terrain singulier</div><h2>Quand la recherche<br>rencontre le son.</h2></div><p>Le son est à la fois un objet physique, un signal à analyser, une expérience perceptive et un matériau de création.</p></div>
+<p class="sound-statement">Le 18 octobre 2024, nous avons donné le premier concert de musique metal au monde <em>sans amplificateurs</em> et spatialisé : les amplis étaient remplacés par des réseaux de neurones développés pendant une thèse CIFRE.</p>
+</div></section>
+
+<section class="sec alt" id="projects"><div class="wrap">
+<div class="sec-head"><div><div class="kicker num"><b>02</b>Selected work</div><h2>Projets &amp; collaborations</h2></div><p>Audio numérique, intelligence artificielle et recherche-création, avec des partenaires académiques et industriels (Arturia, Two Notes, SCRIME…).</p></div>
+<div class="cards two">
+<article class="sound-card"><span class="card-no">01 / M.E.T.A.L.S.</span><div><h3>Modeling Enhanced Techniques for Amplification, Localization, and Spatialisation</h3><p>Trois volets : des amplis guitare et basse par IA en temps réel intégrés dans un plugin ; l'influence des outils numériques sur la spatialisation ; une visualisation lumineuse immersive et synchronisée de la spatialisation.</p></div></article>
+<article class="sound-card"><span class="card-no">02 / TWO NOTES</span><div><h3>Amplis guitare par réseaux de neurones</h3><p>Thèse CIFRE de Tara Vanhatalo (2021–2024) : simulation temps réel d'effets audio non linéaires, sous contrainte de latence inférieure à 10 ms et de maîtrise de l'aliasing.</p></div></article>
+<article class="sound-card"><span class="card-no">03 / ARTURIA</span><div><h3>Effets variant dans le temps</h3><p>Thèse CIFRE de Yann Bourdin (2023–2026) : compresseur API 2500+ avec ses contrôles, phaser vintage modélisé par apprentissage adversarial, prototype temps réel dans une station audio-numérique.</p></div></article>
+<article class="sound-card"><span class="card-no">04 / SCRIME · PRAETORIAN</span><div><h3>Recherche-création</h3><p>Concerts spatialisés avec le SCRIME et le groupe PRAETORIAN, rencontres entre scientifiques, artistes et musiciens autour de l'informatique musicale.</p></div></article>
+</div>
+</div></section>
+
+<section class="sec dark" id="scenes"><div class="wrap">
+<div class="sec-head"><div><div class="kicker num"><b>03</b>On stage</div><h2>Concerts, forums &amp; rencontres.</h2></div><p>Faire entendre la recherche : concerts spatialisés, médiation scientifique et rencontres avec les musiciens et l'industrie.</p></div>
+<div class="timeline">
+<div class="event key"><time>18 octobre 2024</time><h3>Premier concert metal sans amplificateurs et spatialisé</h3><p>À L'Inconnue, avec le SCRIME et le groupe PRAETORIAN, devant une centaine de personnes.</p></div>
+<div class="event"><time>Décembre 2024</time><h3>Séjour chez Arturia, Grenoble</h3><p>Du 17 au 20 décembre 2024.</p></div>
+<div class="event"><time>2025</time><h3>Science &amp; Vie : « Les amplis de guitare, bientôt dépassés ? »</h3><p>Interview sur la modélisation d'amplificateurs par réseaux de neurones.</p></div>
+<div class="event key"><time>1er avril 2025</time><h3>Workshop traitement du signal audio</h3><p>Organisé au Centre Inria de l'université de Bordeaux, avec Arturia, Two Notes, Allendia et des chercheurs académiques.</p></div>
+<div class="event"><time>1–5 septembre 2025</time><h3>DAFx 2025, Ancône (Italie)</h3><p>Conférence internationale sur les effets audio numériques.</p></div>
+<div class="event key"><time>13 décembre 2025</time><h3>Data Party — concert spatialisé</h3><p>Seconde performance live, lors de l'événement de vulgarisation scientifique organisé par Bordeaux Métropole et l'association Les Petits Débrouillards.</p></div>
+<div class="event"><time>30 janvier 2026</time><h3>Rencontre « Recherche scientifique &amp; pratique / enseignement de la guitare »</h3><p>Exposé à L'Inconnue, rencontre ouverte aux guitaristes, bassistes, musicien·nes et pédagogues.</p></div>
+<div class="event"><time>Juin 2026</time><h3>Invitation chez Arturia, Grenoble</h3><p>Les 3, 4 et 5 juin 2026.</p></div>
+<div class="event key"><time>6 novembre 2026</time><h3>Forum Guitare &amp; science, Conservatoire de Bordeaux</h3><p>Organisation du forum, animation de la table ronde sur le son de la guitare électrique, démonstrations, captations audio et vidéo.</p></div>
+<div class="event"><time>11 décembre 2026</time><h3>Data Party, édition 2026</h3><p>Participation à l'organisation ; sonorisation de l'intervention de David McCandless et des artistes.</p></div>
+</div>
+</div></section>
+<footer class="site"><div class="wrap foot"><div><strong>Pierrick Legrand</strong><br><small>MATHEMATICS · SIGNAL PROCESSING · ARTIFICIAL EVOLUTION · AI</small></div><small>© <span class="js-year"></span> Pierrick Legrand · Bordeaux, France</small></div></footer>
+<script src="assets/site.js"></script>
+</body></html>

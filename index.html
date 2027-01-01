@@ -1,35 +1,71 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Accueil — Pierrick Legrand</title><meta name="description" content="Pierrick Legrand — professeur des universités à Bordeaux INP, chercheur à l'IMS et au sein de l'équipe-projet ASTRAL d'Inria.">
+<html lang="fr" data-theme="marine"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accueil — Pierrick Legrand</title><meta name="description" content="Pierrick Legrand — professeur des universités à Bordeaux INP (ENSC), chercheur à l'IMS et à l'équipe-projet ASTRAL du Centre Inria de l'université de Bordeaux, chargé de mission IA de Bordeaux INP.">
+<script>try{var t=localStorage.getItem('pl-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <link rel="stylesheet" href="assets/style.css"></head><body>
-<header><div class="wrap nav">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site"><div class="wrap nav">
 <a class="brand" href="index.html">PIERRICK <span>LEGRAND</span></a>
-<button class="menu" aria-label="Ouvrir le menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
-<nav>
-<a href="index.html">Accueil</a><a href="research.html">Recherche</a><a href="projects.html">Projets</a><a href="publications.html">Publications</a><a href="sound.html">Sound &amp; Technology</a><a href="teaching.html">Enseignement</a><a href="career.html">Parcours</a><a href="engagement.html">Engagement</a><a class="nav-cta" href="contact.html">Contact ↗</a>
-</nav></div></header>
-
+<nav class="main" aria-label="Navigation principale"><a href="research.html">Recherche</a><a href="projects.html">Projets</a><a href="software.html">Logiciels</a><a href="publications.html">Publications</a><a href="sound.html">Son &amp; Tech</a><a href="mission-ia.html" class="hl">Mission IA</a><a href="teaching.html">Enseignement</a><a href="career.html">Parcours</a><a href="engagement.html">Engagement</a><a class="nav-cta" href="contact.html">Contact ↗</a></nav>
+<div class="tools"><button type="button" class="theme-btn" aria-haspopup="true" aria-expanded="false" title="Changer le style du site"><span class="dot"></span><span class="lbl">Style</span></button>
+<button type="button" class="menu" aria-label="Ouvrir le menu" aria-expanded="false">☰</button></div>
+<div class="theme-panel" role="dialog" aria-label="Choix du style"></div>
+</div></header>
+<div id="contenu"></div>
 <section class="hero"><div class="wrap hero-inner">
-<div class="eyebrow">Professeur des universités · Bordeaux, France</div>
+<div class="eyebrow">Professeur des universités · Bordeaux INP · Chargé de mission IA</div>
 <h1>Comprendre les signaux.<br><em>Faire évoluer</em> les idées.</h1>
-<p>Je développe des approches mathématiques et computationnelles à la rencontre du traitement du signal, de l'évolution artificielle et de leurs applications — du vivant aux technologies, de la cognition à la musique.</p>
-<div class="hero-actions"><a class="btn primary" href="research.html">Explorer mes recherches ↗</a><a class="btn" href="career.html">Mon parcours</a></div>
-<div class="hero-meta"><span>Bordeaux INP · ENSC</span><span>IMS · UMR CNRS 5218</span><span>Inria · ASTRAL</span></div>
+<p>Je développe des approches mathématiques et computationnelles à la rencontre du traitement du signal, de l'évolution artificielle et de l'intelligence artificielle — du vivant aux technologies, de la cognition à la musique.</p>
+<div class="hero-actions"><a class="btn primary" href="research.html">Explorer mes recherches ↗</a><a class="btn" href="mission-ia.html">La mission IA de Bordeaux INP</a><a class="btn" href="career.html">Mon parcours</a></div>
+<div class="hero-meta"><span>Bordeaux INP · ENSC</span><span>IMS · UMR CNRS 5218</span><span>Inria · ASTRAL</span><span>Palmes académiques · 2017</span></div>
 </div></section>
-<main><div class="wrap">
-<div class="section-head"><div><div class="kicker">À propos</div><h2>À l'interface des<br>mathématiques et du réel.</h2></div><p>Enseignant-chercheur, je m'intéresse autant aux fondements théoriques qu'à la mise en œuvre de méthodes capables de répondre à des problèmes concrets.</p></div>
-<div class="intro-grid"><div><p class="lead">Mon fil conducteur : concevoir des outils mathématiques et algorithmiques, les comprendre en profondeur, puis les confronter à des données et à des usages réels.</p><p class="muted">Mes travaux mobilisent notamment l'analyse fractale et la régularité des signaux, les algorithmes évolutionnaires, l'optimisation et l'apprentissage automatique.</p></div><div><div class="kicker">Affiliations</div><p><strong>Professeur des universités</strong><br>Bordeaux INP — École Nationale Supérieure de Cognitique (ENSC)</p><p><strong>Chercheur</strong><br>IMS, UMR CNRS 5218 · équipe CIH / groupe Cognitique</p><p><strong>Chercheur associé</strong><br>Équipe-projet ASTRAL, Inria Centre de l'Université de Bordeaux</p></div></div>
-<div class="rule"></div><div class="section-head"><div><div class="kicker">Explorer</div><h2>Recherche, transmission, création : un même fil scientifique.</h2></div></div>
-<div class="cards">
-<a class="card" href="research.html"><span class="card-no">01 / RESEARCH</span><div><h3>Recherche</h3><p>Traitement du signal, analyse fractale, évolution artificielle, optimisation et applications.</p></div><span class="arrow">↗</span></a>
-<a class="card" href="teaching.html"><span class="card-no">02 / TEACHING</span><div><h3>Enseignement</h3><p>Mathématiques appliquées, informatique, sciences cognitives et intelligence artificielle.</p></div><span class="arrow">↗</span></a>
-<a class="card" href="projects.html"><span class="card-no">03 / PROJECTS</span><div><h3>Projets</h3><p>Des idées aux réalisations : logiciels, recherche interdisciplinaire et collaborations.</p></div><span class="arrow">↗</span></a>
-<a class="card" href="publications.html"><span class="card-no">04 / PUBLICATIONS</span><div><h3>Publications</h3><p>Une bibliographie dynamique, alimentée directement par l'archive ouverte HAL.</p></div><span class="arrow">↗</span></a>
-<a class="card" href="sound.html"><span class="card-no">05 / SOUND &amp; TECHNOLOGY</span><div><h3>Sound &amp; Technology</h3><p>Recherche musicale, audio numérique, spatialisation et création technologique.</p></div><span class="arrow">↗</span></a>
-<a class="card" href="engagement.html"><span class="card-no">06 / COMMUNITY</span><div><h3>Engagement</h3><p>Animation scientifique, édition, responsabilités collectives et innovation.</p></div><span class="arrow">↗</span></a>
-</div></div></main>
-<section class="band"><div class="wrap band-grid"><div><div class="kicker">En quelques mots</div><h2>De Nantes à Bordeaux, avec un détour par le Mexique.</h2><p class="muted">Un parcours construit autour des mathématiques appliquées, de la recherche interdisciplinaire et du plaisir de faire dialoguer théorie et expérimentation.</p><a class="textlink" href="career.html">Découvrir le parcours complet →</a></div><div><div class="kicker">À découvrir</div><h2>Une minute avec Inria</h2><p class="muted">Un portrait vidéo autour de mon parcours, de mon métier et de mes recherches.</p><a class="textlink" href="https://www.canal-u.tv/chaines/inria/une-minute-avec/une-minute-avec-pierrick-legrand" target="_blank" rel="noopener">Voir le portrait sur Canal-U ↗</a></div></div></section>
 
-<footer><div class="wrap foot"><div><strong>Pierrick Legrand</strong><br><small>MATHEMATICS · SIGNAL PROCESSING · ARTIFICIAL EVOLUTION</small></div><small>© <span id="year"></span> Pierrick Legrand · Bordeaux, France</small></div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<section class="sec"><div class="wrap">
+<div class="sec-head"><div><div class="kicker num"><b>01</b>À propos</div><h2>À l'interface des<br>mathématiques et du réel.</h2></div><p>Enseignant-chercheur, je m'intéresse autant aux fondements théoriques qu'à la mise en œuvre de méthodes capables de répondre à des problèmes concrets.</p></div>
+<div class="intro-grid"><div><p class="lead">Mon fil conducteur : concevoir des outils mathématiques et algorithmiques, les comprendre en profondeur, puis les confronter à des données et à des usages réels.</p><p class="muted">Deux grands axes — la mesure de la régularité des signaux et les algorithmes évolutionnaires — que je combine avec l'apprentissage automatique pour des applications biomédicales, aéronautiques, juridiques, pédagogiques ou musicales : de l'analyse de biosignaux de pilotes à la modélisation d'amplificateurs de guitare par réseaux de neurones.</p></div>
+<div>
+<div class="item"><strong>Professeur des universités</strong><small>Bordeaux INP — École Nationale Supérieure de Cognitique (ENSC), depuis 2024</small></div>
+<div class="item"><strong>Chargé de mission Intelligence artificielle</strong><small>Bordeaux INP, depuis octobre 2025</small></div>
+<div class="item"><strong>Chercheur</strong><small>IMS, UMR CNRS 5218 · équipe CIH / groupe Cognitique</small></div>
+<div class="item"><strong>Chercheur associé</strong><small>Équipe-projet ASTRAL, Centre Inria de l'université de Bordeaux</small></div>
+<div class="item"><strong>Président de l'Association Évolution Artificielle</strong><small>Depuis 2018</small></div>
+</div></div>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+<div class="sec-head"><div><div class="kicker num"><b>02</b>Actualités</div><h2>En ce moment.</h2></div><p>Quelques repères récents ; la chronologie complète est sur la page de la mission IA.</p></div>
+<div class="cards">
+<a class="card" href="mission-ia.html"><span class="card-no">DÉCEMBRE 2026 · IA</span><div><h3>Groupe de travail IA des INP</h3><p>Le président de Bordeaux INP me propose de prendre la responsabilité du groupe de travail IA commun à l'ensemble des instituts INP.</p></div><span class="arrow">↗</span></a>
+<a class="card" href="sound.html"><span class="card-no">NOVEMBRE 2026 · SON</span><div><h3>Forum Guitare &amp; science</h3><p>Organisation du forum au Conservatoire de Bordeaux : table ronde sur le son de la guitare électrique, démonstrations, captations audio et vidéo.</p></div><span class="arrow">↗</span></a>
+<a class="card" href="engagement.html"><span class="card-no">OCTOBRE 2026 · COMMUNAUTÉ</span><div><h3>EA 2026 à Nice</h3><p>Co-organisation de la conférence Artificial Evolution, du 27 au 29 octobre 2026, après l'édition EA 2024 accueillie au Centre Inria de l'université de Bordeaux.</p></div><span class="arrow">↗</span></a>
+</div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<div class="facts">
+<div class="fact"><b>2 × Best Paper</b><span>GECCO 2010 (Genetic Programming &amp; Real-World Applications)</span></div>
+<div class="fact"><b>3 × finaliste</b><span>des « Humies Awards » (2007, 2013, 2020)</span></div>
+<div class="fact"><b>Brevets</b><span>avec Thales : France, Europe, États-Unis, Chine</span></div>
+<div class="fact"><b>10 ×</b><span>prix du meilleur enseignant, décerné par les étudiants de licence MIASHS</span></div>
+</div>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+<div class="sec-head"><div><div class="kicker num"><b>03</b>Explorer</div><h2>Recherche, transmission, création :<br>un même fil scientifique.</h2></div></div>
+<div class="cards">
+<a class="card" href="research.html"><span class="card-no">01 / RECHERCHE</span><div><h3>Recherche</h3><p>Régularité des signaux, entropies multi-échelles, évolution artificielle, apprentissage profond, brevets.</p></div><span class="arrow">↗</span></a>
+<a class="card" href="mission-ia.html"><span class="card-no">02 / MISSION IA</span><div><h3>Mission IA — Bordeaux INP</h3><p>État des lieux, plan d'action, formation, Mistral ESR, réseau inter-INP : accompagner l'établissement face à l'IA.</p></div><span class="arrow">↗</span></a>
+<a class="card" href="projects.html"><span class="card-no">03 / PROJETS</span><div><h3>Projets &amp; industrie</h3><p>Collaborations avec Pyxiscience, Arturia, Two Notes, Case Law Analytics, LexisNexis, Thales, IBM…</p></div><span class="arrow">↗</span></a>
+<a class="card" href="software.html"><span class="card-no">04 / LOGICIELS</span><div><h3>Logiciels &amp; Matlab</h3><p>FracLab 3.0, la toolbox Matlab d'analyse fractale et multifractale, en téléchargement.</p></div><span class="arrow">↗</span></a>
+<a class="card" href="sound.html"><span class="card-no">05 / SON &amp; TECH</span><div><h3>Sound &amp; Technology</h3><p>Modélisation d'amplificateurs par deep learning, premier concert metal sans amplis et spatialisé.</p></div><span class="arrow">↗</span></a>
+<a class="card" href="publications.html"><span class="card-no">06 / PUBLICATIONS</span><div><h3>Publications</h3><p>Une bibliographie dynamique, alimentée directement par l'archive ouverte HAL.</p></div><span class="arrow">↗</span></a>
+</div>
+</div></section>
+
+<section class="sec"><div class="wrap intro-grid">
+<div><div class="kicker">En quelques mots</div><h2 style="font-size:34px;margin:10px 0">De Nantes à Bordeaux, avec un détour par le Mexique.</h2><p class="muted">Un parcours construit autour des mathématiques appliquées, de la recherche interdisciplinaire et du plaisir de faire dialoguer théorie et expérimentation. Chevalier dans l'ordre des Palmes académiques depuis 2017.</p><a class="textlink" href="career.html">Découvrir le parcours complet →</a></div>
+<div><div class="kicker">À découvrir</div><h2 style="font-size:34px;margin:10px 0">Une minute avec Inria</h2><p class="muted">Un portrait vidéo autour de mon parcours, de mon métier et de mes recherches.</p><a class="textlink" href="https://www.canal-u.tv/chaines/inria/une-minute-avec/une-minute-avec-pierrick-legrand" target="_blank" rel="noopener">Voir le portrait sur Canal-U ↗</a></div>
+</div></section>
+<footer class="site"><div class="wrap foot"><div><strong>Pierrick Legrand</strong><br><small>MATHEMATICS · SIGNAL PROCESSING · ARTIFICIAL EVOLUTION · AI</small></div><small>© <span class="js-year"></span> Pierrick Legrand · Bordeaux, France</small></div></footer>
+<script src="assets/site.js"></script>
 </body></html>
